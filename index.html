@@ -1,0 +1,30 @@
+<div class="app-container">
+  <aside class="sidebar">
+    <div class="logo">
+      <h2>Editor Premium</h2>
+      <span>Total: <b id="count">0</b> decorações</span>
+    </div>
+    
+    <div class="upload-area">
+      <div class="preview-circle" id="dropZone">
+        <canvas id="mainCanvas"></canvas>
+        <div class="upload-hint" id="hint">Clique para subir foto</div>
+      </div>
+      <input type="file" id="uploadInput" accept="image/*" hidden>
+      <button class="btn btn-primary" onclick="document.getElementById('uploadInput').click()">Selecionar Imagem</button>
+      <button class="btn btn-save" id="btnDownload">Baixar Avatar</button>
+    </div>
+  </aside>
+
+  <main class="gallery-container">
+    <div class="gallery-header">
+      <div class="tabs">
+        <button class="tab active" onclick="filterType('all')">Tudo</button>
+        <button class="tab" onclick="filterType('avatars')">Avatares</button>
+        <button class="tab" onclick="filterType('decorations')">Bordas</button>
+      </div>
+      <input type="text" id="search" placeholder="Buscar decoração..." oninput="search()">
+    </div>
+    <div class="grid" id="decorationGallery"></div>
+  </main>
+</div>
